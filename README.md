@@ -2,7 +2,7 @@
 
 Desarrollador de software con enfoque en **FrontEnd** y experiencia full stack, construyendo aplicaciones web y móviles. Me adapto rápido a nuevos entornos, trabajo bien bajo presión y disfruto resolver problemas con actitud proactiva.
 
-- 💼 Desarrollador Full Stack en **Solnustec SA**
+- 💼 Desarrollador Full Stack
 - 🎓 Estudiante de Software en la **Universidad Técnica Particular de Loja (UTPL)**
 - 🌱 Construyendo apps de gestión de entregas a domicilio y finanzas personales
 - 📫 Contacto: camilojoloco123@icloud.com · +593 98 920 4851
