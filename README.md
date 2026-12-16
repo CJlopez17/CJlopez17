@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Camilo López 👋
 
-<!--
-**CJlopez17/CJlopez17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador fullstack. Me gusta crear interfaces rápidas, accesibles y cuidadas.
 
-Here are some ideas to get you started:
+## Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+
+## Proyectos
+
+- [Proyecto 1](https://github.com/usuario/repo): qué hace, en una línea
+- [Proyecto 2](https://github.com/usuario/repo): qué hace, en una línea
+
+## Contacto
+
+[LinkedIn](https://linkedin.com/in/usuario) · [Portafolio](https://tusitio.com)
