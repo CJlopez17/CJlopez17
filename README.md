@@ -34,8 +34,8 @@ Desarrollador de software con enfoque en **FrontEnd** y experiencia full stack, 
 
 ## 💼 Experiencia
 
-**Desarrollador Full Stack — Solnustec SA** · *Marzo 2025 - Presente*
-Desarrollo de sitios web con Angular y WordPress (maquetación, componentización y optimización de rendimiento), apps móviles híbridas con Flutter consumiendo APIs REST con buenas prácticas de seguridad, e implementación de soluciones en Odoo: módulo de gestión de metas comerciales/operativas, cálculo automático de reabastecimiento de inventario, módulo de cotizaciones con motor de reglas de negocio y personalización de punto de venta (POS).
+**Desarrollador Full Stack — Solnustec SA** · *Marzo 2025 - Noviembre 2026*
+Desarrollo de sitios web con Angular y WordPress (maquetación, componentización y optimización de rendimiento), apps móviles híbridas con React Native consumiendo APIs REST con buenas prácticas de seguridad, e implementación de soluciones en Odoo: módulo de gestión de metas comerciales/operativas, cálculo automático de reabastecimiento de inventario, módulo de cotizaciones con motor de reglas de negocio y personalización de punto de venta (POS).
 
 **Desarrollador de videojuegos — UTPL** · *Oct 2024 - Abr 2025*
 Aplicación de realidad aumentada (AR) para simulación y visualización de procedimientos de autopsia con fines educativos, multiplataforma iOS/Android con Unity, modelos 3D interactivos y tracking espacial.
@@ -55,4 +55,4 @@ Nuevos módulos para la app institucional **UTPL+** con Flutter: módulo de hora
 
 ## 📫 Contacto
 
-[GitHub](https://github.com/CJlopez17) · [LinkedIn](https://www.linkedin.com/in/camilo-lópez-83192a310/)
+[GitHub](https://github.com/CJlopez17) · [LinkedIn](https://www.linkedin.com/in/camilo-lópez-83192a310/) · [Instagram](https://www.instagram.com/cj.lopez19/)
